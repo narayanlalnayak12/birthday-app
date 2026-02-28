@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/birthday-app/static/css/main.e6c13ad2.css",
+    "main.js": "/birthday-app/static/js/main.8f82bcde.js",
+    "static/js/453.deec7476.chunk.js": "/birthday-app/static/js/453.deec7476.chunk.js",
+    "static/media/eng2.jpg": "/birthday-app/static/media/eng2.18c089a50dfc7218fd43.jpg",
+    "static/media/eng1.jpg": "/birthday-app/static/media/eng1.97de2cd2dc369102eeed.jpg",
+    "static/media/waiting.jpg": "/birthday-app/static/media/waiting.2364cb10b31b748cc04c.jpg",
+    "static/media/met.jpg": "/birthday-app/static/media/met.f94b82b1bc000a1c086a.jpg",
+    "index.html": "/birthday-app/index.html",
+    "main.e6c13ad2.css.map": "/birthday-app/static/css/main.e6c13ad2.css.map",
+    "main.8f82bcde.js.map": "/birthday-app/static/js/main.8f82bcde.js.map",
+    "453.deec7476.chunk.js.map": "/birthday-app/static/js/453.deec7476.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.8f82bcde.js"
+  ]
+}
